@@ -7,11 +7,12 @@
     "test": "hardhat test",
     "node": "hardhat node",
     "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "seed-demo": "hardhat run scripts/seed-demo.js --network localhost",
     "verify": "node scripts/verify.js",
     "verification-service": "cd verification-service && npm start",
     "tallying-service": "cd tallying-service && npm start",
     "frontend": "cd frontend && npm run dev",
-    "dev": "concurrently \"npm run node\" \"npm run verification-service\" \"npm run tallying-service\" \"npm run frontend\""
+    "dev": "concurrently \"npm run node\" \"sleep 5 && npm run deploy && npm run seed-demo\" \"sleep 10 && npm run verification-service\" \"sleep 10 && npm run tallying-service\" \"sleep 15 && npm run frontend\""
   },
   "keywords": ["blockchain", "voting", "zk-snarks", "semaphore", "privacy"],
   "author": "",
