@@ -1,0 +1,27 @@
+.uniqueness-check {
+  margin: 1rem 0;
+}
+
+.checking-status {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.checking-status p {
+  margin-top: 1rem;
+  color: var(--text-secondary);
+}
+
+.error-detail {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.reuse-notice {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
