@@ -1,0 +1,30 @@
+{
+  "name": "openpoll",
+  "version": "1.0.0",
+  "description": "Decentralized Polling Platform with Zero-Knowledge Privacy",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "verification-service": "cd verification-service && npm start",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["blockchain", "voting", "zk-snarks", "semaphore", "privacy"],
+  "author": "",
+  "license": "AGPL-3.0",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "hardhat": "^2.19.4",
+    "ethers": "^6.10.0"
+  },
+  "dependencies": {
+    "@semaphore-protocol/contracts": "^3.15.2",
+    "@semaphore-protocol/identity": "^3.15.2",
+    "@semaphore-protocol/proof": "^3.15.2",
+    "@semaphore-protocol/group": "^3.15.2",
+    "@openzeppelin/contracts": "^5.0.1"
+  }
+}
+
